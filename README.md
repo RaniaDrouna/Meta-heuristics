@@ -1,7 +1,4 @@
-# Projet 3 – Méta-heuristiques : TSP on 20 Algerian cities
-
-> *Fondements de l'Intelligence Artificielle*, 3rd-year AI Engineering, USTHB
-> Based on **Chapter 3 – Les Méta-heuristiques** (Prof. S. Larabi) and the **Projet 3** statement.
+Méta-heuristiques : TSP on 20 Algerian cities
 
 Starting from **Algiers**, visit the 20 cities of `algeria_20_cities_xy.csv` exactly once and come
 back to Algiers while travelling as few kilometres as possible (Travelling Salesman Problem).
